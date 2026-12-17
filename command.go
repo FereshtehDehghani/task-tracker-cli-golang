@@ -24,7 +24,7 @@ func NewCmdFlags() *CmdFlags{
 
 	flag.StringVar(&cf.Add,"Add","","Add a new todo specify title")
 	flag.StringVar(&cf.Edit,"Edit","","Edit todo specify title")
-	flag.IntVar(&cf.Del,"Delecte",-1,"Specify a todo by index to delete")
+	flag.IntVar(&cf.Del,"Del",-1,"Specify a todo by index to delete")
 	flag.IntVar(&cf.Toggle,"Toggle",-1,"Specify a todo by index to Toggle")
 	flag.BoolVar(&cf.List,"List",false,"List all todos")
 
